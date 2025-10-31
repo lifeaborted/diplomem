@@ -1,0 +1,5 @@
+2025-05-15 17:31:02,526 - CodeChecker - ERROR - Ошибка при выполнении теста 1: TestRunner.run_python_test() missing 1 required positional argument: 'compare_type'
+2025-05-15 17:38:29,420 - CodeChecker - ERROR - Ошибка при выполнении теста 1: TestRunner.run_python_test() missing 1 required positional argument: 'compare_type'
+2025-05-15 17:41:21,905 - CodeChecker - ERROR - Ошибка при выполнении теста 1: TestRunner.run_python_test() missing 1 required positional argument: 'compare_type'
+2025-05-15 17:45:10,999 - CodeChecker - ERROR - Ошибка при выполнении теста 1: 'TestRunner' object has no attribute 'result_display'
+2025-05-18 16:39:28,032 - CodeChecker - ERROR - Ошибка при загрузке списка лабораторных работ: 'CodeCheckerApp' object has no attribute 'config'
