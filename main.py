@@ -10,3 +10,4 @@ if __name__ == "__main__":
     window = CodeCheckerApp()
     window.show()
     sys.exit(app.exec())
+#/

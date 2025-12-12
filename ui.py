@@ -35,7 +35,7 @@ DB_PATH = {
 }
 
 
-# Класс для запуска тестов в отдельном потоке
+# Класс для запуска тестов в отдельном потоке/
 class TestRunner(QThread):
     test_progress = pyqtSignal(int, int)  # Прогресс (текущий, всего)
     test_result = pyqtSignal(int, str, str, str, bool)  # (тест №, ввод, ожидаемый вывод, полученный вывод, результат)
